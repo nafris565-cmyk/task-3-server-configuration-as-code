@@ -1,0 +1,5 @@
+server,check,expected,actual,status,reason
+api-01,MaxAuthTries,3,6,DIFFERENT,must be repaired - no approved change in OPS-NOTES.md
+api-01,X11Forwarding,no,yes,DIFFERENT,must be repaired - no approved change in OPS-NOTES.md
+api-02,all 10 checks,baseline,baseline,OK,no difference found
+web-01,all 10 checks,baseline,baseline,OK,no difference found

@@ -1,0 +1,37 @@
+Task 3: Server Configuration as Code
+
+=== api-01 ===
+openssh-server version: expected=1:8.9p1-3ubuntu0.11 actual=1:8.9p1-3ubuntu0.11 OK
+openssl version: expected=3.0.2-0ubuntu1.19 actual=3.0.2-0ubuntu1.19 OK
+telnetd not installed: expected=absent actual=absent OK
+rsh-server not installed: expected=absent actual=absent OK
+ssh service: expected=running actual=running OK
+chrony service: expected=running actual=running OK
+PermitRootLogin: expected=no actual=no OK
+PasswordAuthentication: expected=no actual=no OK
+MaxAuthTries: expected=3 actual=6 DIFFERENT
+X11Forwarding: expected=no actual=yes DIFFERENT
+
+=== api-02 ===
+openssh-server version: expected=1:8.9p1-3ubuntu0.11 actual=1:8.9p1-3ubuntu0.11 OK
+openssl version: expected=3.0.2-0ubuntu1.19 actual=3.0.2-0ubuntu1.19 OK
+telnetd not installed: expected=absent actual=absent OK
+rsh-server not installed: expected=absent actual=absent OK
+ssh service: expected=running actual=running OK
+chrony service: expected=running actual=running OK
+PermitRootLogin: expected=no actual=no OK
+PasswordAuthentication: expected=no actual=no OK
+MaxAuthTries: expected=3 actual=3 OK
+X11Forwarding: expected=no actual=no OK
+
+=== web-01 ===
+openssh-server version: expected=1:8.9p1-3ubuntu0.11 actual=1:8.9p1-3ubuntu0.11 OK
+openssl version: expected=3.0.2-0ubuntu1.19 actual=3.0.2-0ubuntu1.19 OK
+telnetd not installed: expected=absent actual=absent OK
+rsh-server not installed: expected=absent actual=absent OK
+ssh service: expected=running actual=running OK
+chrony service: expected=running actual=running OK
+PermitRootLogin: expected=no actual=no OK
+PasswordAuthentication: expected=no actual=no OK
+MaxAuthTries: expected=3 actual=3 OK
+X11Forwarding: expected=no actual=no OK

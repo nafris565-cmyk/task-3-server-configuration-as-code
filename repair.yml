@@ -1,0 +1,23 @@
+- name: Repair api-01 SSH configuration
+  hosts: api-01
+  become: true
+  tasks:
+    - name: Set MaxAuthTries to 3
+      ansible.builtin.lineinfile:
+        path: /etc/ssh/sshd_config
+        regexp: '^MaxAuthTries'
+        line: 'MaxAuthTries 3'
+      notify: Restart ssh
+
+    - name: Disable X11Forwarding
+      ansible.builtin.lineinfile:
+        path: /etc/ssh/sshd_config
+        regexp: '^X11Forwarding'
+        line: 'X11Forwarding no'
+      notify: Restart ssh
+
+  handlers:
+    - name: Restart ssh
+      ansible.builtin.service:
+        name: ssh
+        state: restarted
